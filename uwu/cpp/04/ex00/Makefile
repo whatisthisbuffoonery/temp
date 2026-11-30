@@ -4,7 +4,8 @@ INCLUDES := -I./
 
 NAME := thing
 
-SRC := main.cpp ClapTrap.cpp
+SRC := main.cpp Animal.cpp Dog.cpp Cat.cpp
+
 OBJ := $(SRC:.cpp=.o)
 
 all: $(NAME)

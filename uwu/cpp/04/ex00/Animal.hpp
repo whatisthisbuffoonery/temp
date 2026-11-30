@@ -14,6 +14,8 @@ public:
 	Animal&	operator=(const Animal& src);
 	virtual ~Animal(void);
 
-	virtual makeSound(void) const;
-	const std::string&	Animal::gettype(void) const;
+	virtual void makeSound(void) const;
+	const std::string&	gettype(void) const;
 };
+
+#endif
