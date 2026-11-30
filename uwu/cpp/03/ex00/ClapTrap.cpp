@@ -21,6 +21,9 @@ ClapTrap& ClapTrap::operator=(const ClapTrap& src)
 
 ClapTrap::~ClapTrap(void) {std::cout << "destructor" << std::endl;}
 
+ClapTrap::ClapTrap(const std::string& src) : Name(src), HitPoints(10), EnergyPoints(10), AttackDamage(0)
+{std::cout << "string constructor" << std::endl;}
+
 int			ClapTrap::exhausted(void) const
 {
 	if (EnergyPoints > 0)

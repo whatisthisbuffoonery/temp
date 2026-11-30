@@ -13,9 +13,7 @@ DiamondTrap::DiamondTrap(const std::string& name) : ClapTrap(name + suffix, frag
 {std::cout << "diamond string constructor" << std::endl;}
 
 DiamondTrap::DiamondTrap(const DiamondTrap& src) : ClapTrap(src), ScavTrap(src), FragTrap(src), name(src.getDerivedName())
-{
-	std::cout << "diamond copy constructor" << std::endl;
-}
+{std::cout << "diamond copy constructor" << std::endl;}
 
 DiamondTrap::~DiamondTrap(void)
 {std::cout << "diamond destructor" << std::endl;}

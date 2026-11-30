@@ -19,6 +19,8 @@ public:
 	ClapTrap&	operator=(const ClapTrap& src);
 	~ClapTrap(void);
 
+	ClapTrap(const std::string& src);
+
 	std::string	getname(void) const;
 	int			gethp(void) const;
 	int			getenergy(void) const;

@@ -27,6 +27,11 @@ int	main(void)
 	std::cout << "=======" << std::endl;
 
 	david.whoAmI();
-	DiamondTrap	dave = david;
+	DiamondTrap	dave;
+	dave = david;
 	dave.whoAmI();
+
+	std::cout << "=======" << std::endl;
+
+	std::cout << david.FragTrap::getattack() << " " << david.ScavTrap::getattack() << std::endl;
 }

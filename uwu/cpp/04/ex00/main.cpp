@@ -1,5 +1,6 @@
 #include "Dog.hpp"
 #include "Cat.hpp"
+#include "WrongCat.hpp"
 
 int	main(void)
 {
@@ -36,4 +37,19 @@ int	main(void)
 	delete meta;
 	delete i;
 	delete j;
+	std::cout << "=======" << std::endl;
+
+	std::cout << "\"Wrong\" tests:" << std::endl;
+
+	const WrongAnimal* x = new WrongAnimal();
+	//const WrongAnimal* y = new Dog();
+	const WrongAnimal* z = new WrongCat();
+	//std::cout << y->gettype() << " " << std::endl;
+	//y->makeSound();
+	std::cout << z->gettype() << " " << std::endl;
+	z->makeSound(); //will output the cat sound!
+	x->makeSound();
+	delete x;
+	delete z;
+	//delete y;
 }
