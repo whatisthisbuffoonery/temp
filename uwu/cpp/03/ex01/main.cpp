@@ -1,7 +1,5 @@
 #include "ScavTrap.hpp"
 
-//omfg remember to put a main file in ex00
-//plss put energy exhaustion in both
 int	main(void)
 {
 	ScavTrap	bob("bob");
@@ -16,4 +14,5 @@ int	main(void)
 	bob.takeDamage(10);
 	ScavTrap	tmp;
 	tmp = bob;
+	tmp.guardGate();
 }
