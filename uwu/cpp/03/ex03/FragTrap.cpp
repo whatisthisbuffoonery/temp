@@ -16,7 +16,7 @@ FragTrap&	FragTrap::operator=(const FragTrap& src)
 	return (*this);
 }
 
-FragTrap::FragTrap(const std::string& name) : ClapTrap(name, 100, 50, 20) {std::cout << "string scav constructor" << std::endl;}
+FragTrap::FragTrap(const std::string& name) : ClapTrap(name, 100, 100, 30) {std::cout << "frag string constructor" << std::endl;}
 
 void	FragTrap::attack(const std::string& target)
 {
