@@ -11,6 +11,8 @@
 #  define NOEXCEPT throw()
 # endif
 
+class Form;
+
 class Bureaucrat
 {
 private:
@@ -31,10 +33,12 @@ public:
 	void	increment(void);
 	void	decrement(void);
 
+	void	signForm(Form const &form) const;
+
 	class GradeTooHighException : public std::runtime_error
 	{
 	public:
-		explicit	GradeTooHighException(std::string const &src) : std::runtime_error(src) {}
+		explicit	GradeTooHighException(std::string const &src) : std::runtime_error(src) {}//move out.
 		explicit	GradeTooHighException(char const *src) : std::runtime_error(src) {}
 	};
 	class GradeTooLowException : public std::runtime_error

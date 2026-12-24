@@ -26,14 +26,21 @@ bool const			&Form::isSigned(void) const {return (is_signed);}
 unsigned int const	&Form::getSign(void) const {return (signgrade);}
 unsigned int const	&Form::getExec(void) const {return (execgrade);}
 
-void	Form::beSigned(Bureaucrat const &src)
+bool	Form::beSigned(Bureaucrat const &src)
 {
-	if (src.getGrade() >= signgrade)
+	if (!is_signed && src.getGrade() >= signgrade)
+	{
 		is_signed = true;
+		return (false);
+	}
+	return (true);
 }
 
 std::ostream&	operator<<(std::ostream& out, const Form& src)
 {
-	out << src.getName() << ", bureaucrat grade " << src.getGrade();//no endl
+	out << src.getName() << ", Form, grade to sign: " << src.getSign() << ", grade to execute: " << src.getExec();//no endl
+	if (!is_signed)
+		out << " not";
+	out << " signed";
 	return (out);
 }

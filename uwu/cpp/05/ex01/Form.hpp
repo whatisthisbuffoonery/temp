@@ -35,6 +35,8 @@ public:
 	void	increment(void);
 	void	decrement(void);
 
+	bool	beSigned(Bureaucrat const &src);
+
 	class GradeTooHighException : public std::runtime_error
 	{
 	public:

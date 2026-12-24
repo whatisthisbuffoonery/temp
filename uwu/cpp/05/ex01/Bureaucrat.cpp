@@ -38,3 +38,19 @@ std::ostream&	operator<<(std::ostream& out, const Bureaucrat& src)
 	out << src.getName() << ", bureaucrat grade " << src.getGrade();//no endl
 	return (out);
 }
+
+void	Bureaucrat::signForm(Form const &form) const
+{
+	std::cout << name;
+	if (form.beSigned(*this))
+		std::cout << " signed " << form.getName();
+	else
+	{
+		std::cout << " couldn't sign " << form.getName() << " because it ";
+		if (form.isSigned())
+			std::cout << "was already signed";
+		else
+			std::cout << "needs a higher grade bureaucrat";
+	}
+	std::cout << std::endl;
+}
